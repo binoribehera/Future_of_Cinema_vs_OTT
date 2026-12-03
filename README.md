@@ -55,4 +55,4 @@ Open this directory as the project root and run notebooks in order. Data paths a
 Python, pandas, NumPy, Matplotlib, Seaborn, SciPy, Jupyter Notebook.
 
 ## Author
-Radha Teli | Marketing Research & Business Analytics Portfolio
+Binori Behera | Marketing Research & Business Analytics Portfolio
